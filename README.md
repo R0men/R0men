@@ -4,6 +4,8 @@
 
 I'm a full-stack developer and DevOps from Ukraine. I like owning a product end to end: the idea, the interface, the backend and data behind it, and the server it runs on.
 
+**Get in touch:** [Telegram @R0me_n](https://t.me/R0me_n) · [hello@silentship.dev](mailto:hello@silentship.dev)
+
 ## My products
 
 ### [silentship](https://silentship.dev) · [source](https://github.com/R0men/silentship)
